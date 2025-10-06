@@ -1,0 +1,1 @@
+# sc-2025-selinux-kafka
